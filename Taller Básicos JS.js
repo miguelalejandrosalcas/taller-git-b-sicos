@@ -48,7 +48,7 @@ let objeto = {
     nombre: "Alejandro",
     numero: "123123123"
 }
-sfasdf
+sfasdfasfasdfasd
 // const palabra = "asdfasdfasdf";
 // for (i = 0; i < palabra.length; i++) {
 //     console.log(palabra[i]);
