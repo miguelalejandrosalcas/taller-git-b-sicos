@@ -1,5 +1,7 @@
 const prompt = require('prompt-sync')();
 
+// // Ejercicio 1
+
 // let total = parseInt(prompt("¿Cuánto es el total de la compra?"));
 // let porcentaje = parseInt(prompt("Digite por favor el porcentaje de la propina que desea dar: "));
 
@@ -13,7 +15,7 @@ const prompt = require('prompt-sync')();
 
 
 
-// Ejercicio 2
+// // Ejercicio 2
 
 // let arrayContrasena = [];
 // let contrasena = prompt(`Digite su contraseña por favor: `);
@@ -27,8 +29,8 @@ const prompt = require('prompt-sync')();
 // }
 
 
-// Ejercicio 3
-                    // [           0             ,                   1           ]
+// // Ejercicio 3
+//                     [           0             ,                   1           ]
 // const inventario = [{ nombre: "Camisa", precio: 20}, { nombre: "Zapatos", precio: 50}]
 
 // function buscarNombre(nombre, inventario) {
@@ -48,26 +50,32 @@ const prompt = require('prompt-sync')();
 // console.log(producto2);
 // console.log(producto3);
 
+
+
 // Ejercicio 4
 
-// const notas = [3.534, 4.231, 2.232, 4.678];
+// let nota = parseFloat(prompt("Digite sus notas separadas cada una por una ,:"))
+let notas = prompt("Digite sus notas separadas por comas:");
 
-// // let nota = parseFloat(prompt("Digite sus notas separadas cada una por una ,:"))
-// // notas.push(nota);
+function calcularPromedio() {
 
+    let notasSeparadas = notas.split(",");
+    let suma = 0;
 
-// function calcularPromedio(notas) {
-//     let promedio = 0;
-//     for(i = 0; i < notas.length; i++) {
-//         promedio = promedio + notas[i];        
-//     }
-//     promedio = promedio / notas.length;
-//     return promedio.toFixed(2);
-// }
+    for (let i = 0; i < notasSeparadas.length; i++) {
+        suma += parseFloat(notasSeparadas[i]);
+    }
 
-// console.log(calcularPromedio(notas));
+    let promedio = suma / notasSeparadas.length;
 
-// Ejercicio 5
+    return promedio.toFixed(2);
+}
+
+console.log("Promedio:", calcularPromedio());
+
+//calcularPromedio();
+
+// // Ejercicio 5
 
 // const usuarios = [
 //     {
@@ -110,52 +118,78 @@ const prompt = require('prompt-sync')();
 
 // let usuario = filtrarUsuarios(usuarios, 18);
 
-// function sumar (a, b) {
-//     return a + b
+// // function sumar (a, b) {
+// //     return a + b
+// // }
+
+// // console.log(sumar(3, 6));
+
+// console.log();
+// console.log();
+// console.log();
+
+
+// // Ejercicio 6 
+
+// let text = prompt("Digite un texto por favor:")
+// let palabras; // = [];
+
+// function contarPalabras(text) {
+//     palabras = text.split(" ");
+//     return palabras.length;
 // }
 
-// console.log(sumar(3, 6));
+// let mostrarpalabras = contarPalabras(text);
+// console.log(mostrarpalabras);
+// console.log();
+// console.log();
+// console.log();
+
+// // Ejercicio 7
 
 
-// Ejercicio 6 
+// let saldo = parseInt(prompt("Digite su saldo actual en su cuenta por favor: $"));
+// let monto = parseInt(prompt("Digite el monto que desea retirar por favor: $"));
 
-let text = prompt("Digite un texto por favor:")
-let palabras; // = [];
+// function retirarDinero(saldo, monto) {
+//     if (saldo >= monto && monto > 0) {
+//         nuevoSaldo = saldo - monto;
+//         console.log("Su nuevo saldo es $" + nuevoSaldo);  
+//         return nuevoSaldo;      
+//     }
+//     else {
+//         console.log("Fondos insuficientes")
+//     }
+// }
 
-function contarPalabras(text) {
-    palabras = text.split(" ");
-    return palabras.length;
-}
-
-let mostrarpalabras = contarPalabras(text);
-console.log(mostrarpalabras);
+// let cajero = retirarDinero(saldo, monto);
+// console.log();
+// console.log();
+// console.log();
 
 
-// Ejercicio 7
+// // Ejercicio 8
 
+// let USD = 4000;
+// let EUR = 5000;
 
-let saldo = parseInt(prompt("Digite su saldo actual en su cuenta por favor: $"));
-let monto = parseInt(prompt("Digite el monto que desea retirar por favor: $"));
+// let montoSaldo = parseInt(prompt("Digite el monto que desea convertir: $"));
+// console.log();
+// console.log("Elije el tipo de moneda al cual desea convertir su saldo");
+// let monedaDestino = prompt("Digite USD o EUR por favor: ")
 
-function retirarDinero(saldo, monto) {
-    if (saldo >= monto && monto > 0) {
-        nuevoSaldo = saldo - monto;
-        console.log("Su nuevo saldo es $" + nuevoSaldo);  
-        return nuevoSaldo;      
-    }
-    else {
-        console.log("Fondos insuficientes")
-    }
-}
+// function convertirMoneda(montoSaldo, monedaDestino) {
+//     if (monedaDestino == "USD") {
+//         calculoConversion = montoSaldo / USD;
+//         console.log("El monto convertido a dólares es: $" + calculoConversion);
+//         return calculoConversion;
+//     }
+//     if (monedaDestino == "EUR") {
+//         calculoConversion = montoSaldo / EUR;
+//         console.log("El monto convertido a euros es: $" + calculoConversion);
+//         return calculoConversion;
+//     }
+// }
 
-let cajero = retirarDinero(saldo, monto);
-let USD = 4000;
-let EUR = 5000;
+// convertirMoneda(montoSaldo, monedaDestino);
 
-// Ejercicio 8
-
-let monto = parseInt(prompt("Digite el monto que desea convertir: $"));
-
-function convertirMoneda(monto, monedaDestino) {
-    
-}
