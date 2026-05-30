@@ -15,41 +15,147 @@ const prompt = require('prompt-sync')();
 
 // Ejercicio 2
 
-let arrayContrasena = [];
-let contrasena = prompt(`Digite su contraseña por favor: `);
+// let arrayContrasena = [];
+// let contrasena = prompt(`Digite su contraseña por favor: `);
 
-function validarContrasena(contrasena) {
-    if(contrasena.length >= 8) {
-        for (let i = 0; i < contrasena.length; i++) {
+// function validarContrasena(contrasena) {
+//     if(contrasena.length >= 8) {
+//         for (let i = 0; i < contrasena.length; i++) {
 
-        }
-    }
-}
+//         }
+//     }
+// }
 
+
+// Ejercicio 3
                     // [           0             ,                   1           ]
-const inventario = [{ nombre: "Camisa", precio: 20}, { nombre: "Zapatos", precio: 50}]
+// const inventario = [{ nombre: "Camisa", precio: 20}, { nombre: "Zapatos", precio: 50}]
+
+// function buscarNombre(nombre, inventario) {
+//     for (let i = 0; i < inventario.length; i++) {
+
+//         if (inventario[i].nombre === nombre){
+//             return inventario[i];
+//         }
+//     }
+//     return null;
+// }
+
+// let producto2 = buscarNombre("Camisa", inventario);
+// let producto1 = buscarNombre("Zapatos", inventario);
+// let producto3 = buscarNombre("Cartera", inventario);
+// console.log(producto1);
+// console.log(producto2);
+// console.log(producto3);
+
+// Ejercicio 4
+
+// const notas = [3.534, 4.231, 2.232, 4.678];
+
+// // let nota = parseFloat(prompt("Digite sus notas separadas cada una por una ,:"))
+// // notas.push(nota);
 
 
-function buscarNombre(nombre, inventario) {
-    for (let i = 0; i < inventario.length; i++) {
+// function calcularPromedio(notas) {
+//     let promedio = 0;
+//     for(i = 0; i < notas.length; i++) {
+//         promedio = promedio + notas[i];        
+//     }
+//     promedio = promedio / notas.length;
+//     return promedio.toFixed(2);
+// }
 
-        if (inventario[i].nombre === nombre){
-            return inventario[i];
-        }
+// console.log(calcularPromedio(notas));
+
+// Ejercicio 5
+
+// const usuarios = [
+//     {
+//         nombre: "Ana", 
+//         edad: 25,
+//         pais: "Colombia"
+//     },
+//     {
+//         nombre: "Mario", 
+//         edad: 30,
+//         pais: "Ecuador"
+//     },
+//     {
+//         nombre: "José", 
+//         edad: 20,
+//         pais: "Colombia"
+//     },
+//     {
+//         nombre: "José", 
+//         edad: 16,
+//         pais: "Colombia"
+//     }
+// ]
+
+
+// let usuarioMayoresDeEdad = [];
+
+// function filtrarUsuarios(usuarios, edadMinima) {
+//     for (let i = 0; i < usuarios.length; i++) {
+//         if(usuarios[i].edad >= edadMinima) {
+//             console.log("Cumple con la edad mínima para poder entrar y tomar alcohol y meter vicio");   
+//             usuarioMayoresDeEdad.push(usuarios);
+//         }
+//         else {
+//             console.log("No cumple con la edad mínima.");
+//         }
+//     }
+//     return usuarioMayoresDeEdad;
+// }
+
+// let usuario = filtrarUsuarios(usuarios, 18);
+
+// function sumar (a, b) {
+//     return a + b
+// }
+
+// console.log(sumar(3, 6));
+
+
+// Ejercicio 6 
+
+let text = prompt("Digite un texto por favor:")
+let palabras; // = [];
+
+function contarPalabras(text) {
+    palabras = text.split(" ");
+    return palabras.length;
+}
+
+let mostrarpalabras = contarPalabras(text);
+console.log(mostrarpalabras);
+
+
+// Ejercicio 7
+
+
+let saldo = parseInt(prompt("Digite su saldo actual en su cuenta por favor: $"));
+let monto = parseInt(prompt("Digite el monto que desea retirar por favor: $"));
+
+function retirarDinero(saldo, monto) {
+    if (saldo >= monto && monto > 0) {
+        nuevoSaldo = saldo - monto;
+        console.log("Su nuevo saldo es $" + nuevoSaldo);  
+        return nuevoSaldo;      
+    }
+    else {
+        console.log("Fondos insuficientes")
     }
 }
 
-let producto = buscarNombre("Hola", inventario);
-if (producto == true) {
+let cajero = retirarDinero(saldo, monto);
+let USD = 4000;
+let EUR = 5000;
+
+// Ejercicio 8
+
+let monto = parseInt(prompt("Digite el monto que desea convertir: $"));
+
+function convertirMoneda(monto, monedaDestino) {
     
 }
-
-let objeto = {
-    nombre: "Alejandro",
-    numero: "123123123"
-}
-sfasdfasfasdfasd
-// const palabra = "asdfasdfasdf";
-// for (i = 0; i < palabra.length; i++) {
-//     console.log(palabra[i]);
-// }
